@@ -1,0 +1,12 @@
+# Flask Todo (Basit)
+
+Basit bir Flask uygulaması. Çalıştırmak için:
+
+```
+python -m venv venv
+source venv/bin/activate   # Windows: venv\Scripts\activate
+pip install -r requirements.txt
+python app.py
+```
+
+Sonra tarayıcıda http://127.0.0.1:5000/ açın.

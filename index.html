@@ -1,0 +1,16 @@
+<!doctype html>
+<html>
+<head><meta charset='utf-8'><title>Flask Todo</title></head>
+<body>
+<h1>Todo List</h1>
+<form method="post">
+  <input name="todo" placeholder="Yeni görev">
+  <button type="submit">Ekle</button>
+</form>
+<ul>
+{% for t in todos %}
+  <li>{{ t }}</li>
+{% endfor %}
+</ul>
+</body>
+</html>
